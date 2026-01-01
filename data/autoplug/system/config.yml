@@ -1,0 +1,20 @@
+# #######################################################################################################################
+#     ___       __       ___  __
+#    / _ |__ __/ /____  / _ \/ /_ _____ _
+#   / __ / // / __/ _ \/ ___/ / // / _ `/
+#  /_/ |_\_,_/\__/\___/_/  /_/\_,_/\_, /
+#                                 /___/ System-Config
+# DO NOT CHANGE ANYTHING IN HERE, UNLESS YOU KNOW WHAT YOU ARE DOING!
+# 
+# #######################################################################################################################
+config: 
+  is-autostart-registered: false
+  timestamp-last-updater-tasks: 18/12/2025 04:06:44
+  timestamp-last-backup-task: 18/12/2025 04:06:38
+  # If localhost is used below, remember to set this to false too!
+  autoplug-web-ssl: true
+  # Set to localhost to test on the local server.
+  # Otherwise set to 144.91.78.158 or autoplug.one to connect with the default production server (remember to enable autoplug-web-ssl in this case too).
+  autoplug-web-ip: 144.91.78.158
+  autoplug-web-port: 35555
+  autoplug-plugin-key: HE9iQGHVvj1S42ph2WHD2YvSRgMOfVtxUSV75BVMyLLUgka6alBdDkkBJk6h3xlbkVLBntM5QyZLUSxkVZ3oi8Ak8te3vFz0PgYRTiFQcJQdmdcUCYCcAqXNXrEPqrZONdAOcQu4AJYviGah4deMrmHmRcbkxVTYsG3BH282BTylookyxUznp0D5odG8UChjkea9fnTRnovsfxsHG6zDGphRuTNOtqq0Wqd76Bmhzj4fDNel8JgYM0pJ4ld5XSBLMluZYFFDB4sLSiMtTHRvc7HGYnYAMo7nDnVrrZycgUVODvcCinXXyQJraL4tv2EqVgY3ESbKvVVxNuB77geUG4bJ6CmKpiJdAtU43bVgx3LZHx7NTU9kgWkBrhHhgnv1WGcCKno3Uu87zLrLy24lBhK7XedCprPAWza2HGPYlhkYdlmze5ydvydkFk5GapqNKUZzrvEYlel73DLstKTzKP3lhhhRfHBHjSP9ZenWgWpl9HI4s2YY

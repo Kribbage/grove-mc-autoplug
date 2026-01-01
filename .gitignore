@@ -1,0 +1,6 @@
+data/*
+!data/autoplug
+!data/autoplug/*
+data/autoplug/logs
+data/autoplug/downloads
+data/autoplug/backups
